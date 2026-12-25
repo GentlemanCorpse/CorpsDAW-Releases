@@ -1,2 +1,21 @@
-# CorpsDAW-Releases
-A step-sequencer-focused DAW for experimental and electronic music.
+# CorpsDAW
+
+A personal step-sequencer-focused digital audio workstation for Windows, built for experimental and electronic music.
+
+## Features
+
+- Endless step timeline and independent track loops
+- Pattern and note randomization
+- Multi-sample sampler with several playback modes
+- Per-step velocity, probability and ratchets
+- VST3 instrument and effect hosting
+
+## Downloads
+
+CorpsDAW is currently in development. No public builds are available yet.
+
+[View releases](https://github.com/GentlemanCorpse/CorpsDAW-Releases/releases)
+
+## About this repository
+
+This repository is for public project information and future releases. The CorpsDAW application source code is private.
