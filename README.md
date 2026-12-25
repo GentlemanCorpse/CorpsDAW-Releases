@@ -2,6 +2,10 @@
 
 A personal step-sequencer-focused digital audio workstation for Windows, built for experimental and electronic music.
 
+[Visit the project website](https://gentlemancorpse.github.io/CorpsDAW-Releases/)
+
+[![CorpsDAW screenshot](assets/main.webp)](https://gentlemancorpse.github.io/CorpsDAW-Releases/)
+
 ## Features
 
 - Endless step timeline and independent track loops
