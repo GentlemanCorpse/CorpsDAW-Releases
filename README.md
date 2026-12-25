@@ -11,7 +11,7 @@ A personal step-sequencer-focused digital audio workstation for Windows, built f
 - Endless step timeline and independent track loops
 - Pattern and note randomization
 - Multi-sample sampler with several playback modes
-- Per-step velocity, probability and ratchets
+- Per-step velocity and probability
 - VST3 instrument and effect hosting
 
 ## Downloads
