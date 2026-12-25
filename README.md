@@ -16,10 +16,16 @@ A personal step-sequencer-focused digital audio workstation for Windows, built f
 
 ## Downloads
 
-CorpsDAW is currently in development. No public builds are available yet.
+**CorpsDAW v0.7 — Initial Release**
+
+Early public preview for Windows (64-bit). Still in active development.
+
+[Download CorpsDAW v0.7 (ZIP)](https://github.com/GentlemanCorpse/CorpsDAW-Releases/releases/download/v0.7/CorpsDAW-0.7-win-x64.zip)
+
+[Release notes](https://github.com/GentlemanCorpse/CorpsDAW-Releases/releases/tag/v0.7)
 
 [View releases](https://github.com/GentlemanCorpse/CorpsDAW-Releases/releases)
 
 ## About this repository
 
-This repository is for public project information and future releases. The CorpsDAW application source code is private.
+This repository is for public project information and releases. The CorpsDAW application source code is private.
