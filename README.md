@@ -1,3 +1,8 @@
+Working on - 26/12/26
+Window scaling and optimisation for smaller resolustions. Worked only with it on my ultrawide screen and testing the download on my laptop showed that I need to fix the scale mangament.
+menus aremoved, buttons replaced by symbols to save space etc.
+
+
 # CorpsDAW
 
 A personal step-sequencer-focused digital audio workstation for Windows, built for experimental and electronic music.
