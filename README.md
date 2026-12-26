@@ -12,15 +12,20 @@ CorpsDAW is designed around the step sequencer rather than a conventional piano 
 
 - **Sequencing:** continuous timeline, independent track loops, per-step velocity, probability, pitch, octave, transpose and sample decay locks.
 - **Sound sources:** multi-sample sampler with controlled repeats and slot locks, tempo-synchronised Loop Player and VST3 instruments.
-- **Generative tools:** pattern randomisation, chord generation, transpose sequences and VST parameter randomisation.
+- **Generative tools:** pattern randomisation, chord generation, lockable transpose sequences in Note FX, global and per-bank VST parameter randomisation.
 - **Editing:** MIDI note and chord step input, block editing, reusable pattern presets and clip placement previews.
 - **Arrangement:** style-based generator, track roles, groups and priorities, editable preview and auditioning.
-- **Sound processing:** VST3 track and master effects, parameter automation and per-track sidechain amount.
-- **Workflow:** searchable plugin catalogue, coloured plugin windows, miniatures, custom themes, autosave and crash recovery.
+- **Sound processing:** VST3 track and master effects, parameter automation with bounded randomisation, and per-track sidechain amount.
+- **Workflow:** searchable plugin catalogue, coloured plugin windows, continuous per-instance parameter-bank learning from supported plugin gestures, custom themes, autosave and crash recovery.
+- **Responsive interface:** compact transport, collapsible and horizontally scrollable device rack, adaptive clip previews, and a choice of plugin miniatures or compact vertical text docking.
 
 ## Development
 
-**26 December 2026 — Responsive UI update (Phase 1 complete).** Compact transport icons, skull-logo menu and flexible window sizing are implemented in the development build. Collapsible device-rack modules, adaptive plugin miniatures and independent UI scaling are planned next.
+**26 December 2026 — v0.7.7 to v0.7.9**
+
+- **v0.7.9 — VST and automation workflow:** continuous parameter-bank learning even when the rack is not visible; Automation Randomizer in the instrument and track-effect VST racks, aligned with the parameter banks; improved button hover rendering during playback.
+- **v0.7.8 — Note FX organisation:** Transpose Sequence moved from Pattern to Note FX, keeping generators separate from note-processing tools.
+- **v0.7.7 — Responsive UI:** compact transport and skull-logo menu, reduced minimum window size, collapsible and scrollable rack modules, adaptive clip previews, refined VST controls, optional vertical text docking, and improved multi-monitor dialog positioning.
 
 See the [development history](https://gentlemancorpse.github.io/CorpsDAW-Releases/#history) for a chronological overview of implemented milestones.
 
@@ -28,15 +33,13 @@ The feature overview and development history describe ongoing development. Some 
 
 ## Downloads
 
-**CorpsDAW v0.7 — Initial Release**
+**CorpsDAW — Public preview for Windows (64-bit)**
 
-Early public preview for Windows (64-bit). Still in active development.
+Still in active development. Download the Windows x64 ZIP from the newest published release on GitHub (including pre-releases).
 
-[Download CorpsDAW v0.7 (ZIP)](https://github.com/GentlemanCorpse/CorpsDAW-Releases/releases/download/v0.7/CorpsDAW-0.7-win-x64.zip)
+[Download CorpsDAW / View release notes](https://github.com/GentlemanCorpse/CorpsDAW-Releases/releases)
 
-[Release notes](https://github.com/GentlemanCorpse/CorpsDAW-Releases/releases/tag/v0.7)
-
-[View releases](https://github.com/GentlemanCorpse/CorpsDAW-Releases/releases)
+If a SHA-256 checksum is provided alongside the ZIP, you can use it to verify the download.
 
 ## About this repository
 
