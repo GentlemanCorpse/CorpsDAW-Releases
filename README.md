@@ -13,13 +13,21 @@ CorpsDAW is designed around the step sequencer rather than a conventional piano 
 - **Sequencing:** continuous timeline, independent track loops, per-step velocity, probability, pitch, octave, transpose and sample decay locks.
 - **Sound sources:** multi-sample sampler with controlled repeats and slot locks, tempo-synchronised Loop Player and VST3 instruments.
 - **Generative tools:** pattern randomisation, chord generation, lockable transpose sequences in Note FX, global and per-bank VST parameter randomisation.
-- **Editing:** MIDI note and chord step input, block editing, reusable pattern presets and clip placement previews.
+- **Editing:** MIDI note and chord step input, block editing, side-by-side factory and user pattern presets, and clip placement previews.
 - **Arrangement:** style-based generator, track roles, groups and priorities, editable preview and auditioning.
-- **Sound processing:** VST3 track and master effects, parameter automation with bounded randomisation, and per-track sidechain amount.
-- **Workflow:** searchable plugin catalogue, coloured plugin windows, continuous per-instance parameter-bank learning from supported plugin gestures, custom themes, autosave and crash recovery.
+- **Sound processing:** up to three VST3 effects per track and four on the master, visible FX slot status indicators, parameter automation with bounded randomisation, and per-track sidechain amount.
+- **Audio export and bounce:** offline or realtime stereo WAV master export with full arrangement, loop region or custom step range, adjustable start step, sample rate, bit depth and render tail. Bounce a single-track selection to WAV or a new muted Loop Player or Sampler track, with optional track FX, peak normalisation and loop warm-up.
+- **Workflow:** plugin catalogue search including descriptions, track/master effect recommendations, coloured plugin windows, continuous per-instance parameter-bank learning from supported plugin gestures, custom themes, status-bar tooltips, autosave and crash recovery. E selects Edit mode, S selects Selection mode, W reopens the last plugin miniature, and pressing Stop twice triggers MIDI Panic.
 - **Responsive interface:** compact transport, collapsible and horizontally scrollable device rack, adaptive clip previews, and a choice of plugin miniatures or compact vertical text docking.
 
 ## Development
+
+**27 December 2026 — v0.7.10 to v0.8.2**
+
+- **v0.8.2 — Selection bounce & plugin discovery:** editable export step range, single-track bounce to WAV or a new muted Loop Player/Sampler track, configurable Bounced Loops folder, optional track FX, peak normalisation and loop warm-up; expanded plugin search including descriptions and Track/Master recommendations.
+- **v0.8.1 — FX slot visibility:** all three track FX slots and four master FX slots are consistently visible, with indicators for loaded and bypassed effects and direct access to empty slots.
+- **v0.8.0 — Master audio export:** offline and realtime stereo WAV rendering, optional realtime monitoring, 44.1/48/96 kHz, 16/24-bit PCM or 32-bit float, render tails, progress and cancellation.
+- **v0.7.10 — Editing workflow & MIDI Panic:** direct factory/user pattern preset columns, E/S editing shortcuts, improved status-bar help, and double-Stop panic for stuck notes and audio tails.
 
 **26 December 2026 — v0.7.7 to v0.7.9**
 
