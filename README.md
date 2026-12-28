@@ -11,16 +11,28 @@ A personal step-sequencer-focused digital audio workstation for Windows, built f
 CorpsDAW is designed around the step sequencer rather than a conventional piano roll or mixer.
 
 - **Sequencing:** continuous timeline, independent track loops, per-step velocity, probability, pitch, octave, transpose and sample decay locks.
-- **Sound sources:** multi-sample sampler with controlled repeats and slot locks, tempo-synchronised Loop Player and VST3 instruments.
+- **Sound sources:** multi-sample sampler with controlled repeats and slot locks, tempo-synchronised Loop Player, VST3 instruments and a built-in Drum Machine.
+- **Drum Machine:** six independent sample channels with a shared kit and 12 named pattern slots, individual cycle lengths and playback directions, sample and rhythm Dice with locks, probability and per-step sound settings. Context-aware randomisation varies only active steps when a step-lock parameter is selected. Audition patterns independently, Shift-click to copy a pattern, and place full-length named blocks with miniature rhythm previews in the main timeline.
 - **Generative tools:** pattern randomisation, chord generation, lockable transpose sequences in Note FX, global and per-bank VST parameter randomisation.
 - **Editing:** MIDI note and chord step input, block editing, side-by-side factory and user pattern presets, and clip placement previews.
-- **Arrangement:** style-based generator, track roles, groups and priorities, editable preview and auditioning.
-- **Sound processing:** up to three VST3 effects per track and four on the master, visible FX slot status indicators, parameter automation with bounded randomisation, and per-track sidechain amount.
+- **Arrangement:** style-based generator, track roles, groups and priorities, editable preview and auditioning. Drum Machine patterns can be arranged manually; automatic pattern-role selection is not part of this milestone.
+- **Track controls & sound processing:** per-track volume, stereo pan and swing; up to three VST3 effects per track and four on the master, visible FX slot status indicators, parameter automation with bounded randomisation, and per-track sidechain amount.
 - **Audio export and bounce:** offline or realtime stereo WAV master export with full arrangement, loop region or custom step range, adjustable start step, sample rate, bit depth and render tail. Bounce a single-track selection to WAV or a new muted Loop Player or Sampler track, with optional track FX, peak normalisation and loop warm-up.
 - **Workflow:** plugin catalogue search including descriptions, track/master effect recommendations, coloured plugin windows, continuous per-instance parameter-bank learning from supported plugin gestures, custom themes, status-bar tooltips, autosave and crash recovery. E selects Edit mode, S selects Selection mode, W reopens the last plugin miniature, and pressing Stop twice triggers MIDI Panic.
 - **Responsive interface:** compact transport, collapsible and horizontally scrollable device rack, adaptive clip previews, and a choice of plugin miniatures or compact vertical text docking.
 
 ## Development
+
+**28 December 2026 — v0.8.9.0 to v0.9.0.0**
+
+- **v0.9.0.0 — Drum Machine milestone:** named pattern slots, full-length timeline blocks with schematic six-row rhythm previews, live visual updates, pattern names retained when copying, and full names in the status bar.
+- **v0.8.9.1 — Context-aware Drum Machine randomisation:** compact Samples, Sound, Random and Step Sequencer modules; independent Density/Amount settings, bounded random step locks on active steps, repeat motifs, and Dice All limited to loaded, unlocked channels. Volume replaces the separate Velocity control, with migration of existing values and locks.
+- **v0.8.9.0 — Drum step locks:** per-step attack, decay, volume, pan, probability and pitch editing with draggable bars, plus Shift-click pattern copying including step locks.
+
+**27 December 2026 — v0.8.3 to v0.8.8**
+
+- **v0.8.4–v0.8.8 — Drum Machine foundations:** six sample channels, sample Dice and locks, 12 patterns, per-channel density, repeat, length and playback direction, full-length pattern blocks in the main timeline, and independent pattern auditioning. Ping-pong plays forward and backward including the endpoints; pattern duration follows the longest channel cycle.
+- **v0.8.3 — Track performance & MIDI reliability:** per-track pan and swing knobs, compact volume/pan/swing controls, a two-column sidechain amount layout and safeguards for MIDI note-offs during plugin processing interruptions.
 
 **27 December 2026 — v0.7.10 to v0.8.2**
 
